@@ -36,3 +36,4 @@
 - `tools/deploy_pages.sh` 추가 — 클린 웹 빌드 후 `gh-pages` 브랜치로 배포
 - GitHub 공개 저장소 `WBmaker2/match3-lab` 생성, `main` 브랜치 푸시
 - GitHub Pages 배포: https://wbmaker2.github.io/match3-lab/
+- README의 로컬 상대 경로 링크(`../fraction-gems`)를 GitHub에서 깨지지 않도록 일반 텍스트로 정리

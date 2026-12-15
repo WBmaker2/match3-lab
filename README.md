@@ -1,6 +1,6 @@
 # match3-lab — 분수 젬 마스터 Phase 0 워밍업
 
-[분수 젬 마스터 (fraction-gems)](../fraction-gems) 본 프로젝트를 시작하기 전에, Kenney **Starter Kit Match-3** 템플릿 위에 기본 스택 에셋을 하나씩 얹어 보는 연습 프로젝트입니다.
+**분수 젬 마스터 (fraction-gems)** 본 프로젝트를 시작하기 전에, Kenney **Starter Kit Match-3** 템플릿 위에 기본 스택 에셋을 하나씩 얹어 보는 연습 프로젝트입니다.
 
 - **웹에서 바로 플레이:** https://wbmaker2.github.io/match3-lab/
 - **소스 저장소:** https://github.com/WBmaker2/match3-lab

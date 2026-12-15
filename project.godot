@@ -1,0 +1,49 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="Starter Kit Match-3"
+config/tags=PackedStringArray("starterkit")
+run/main_scene="uid://b8cjd5xlk3m1p"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+boot_splash/bg_color=Color(0.9254902, 0.9254902, 0.9607843, 1)
+boot_splash/image="uid://dfelygr7jpcpe"
+config/icon="uid://bk67gaj8ly6sy"
+
+[autoload]
+
+Audio="*res://scripts/audio.gd"
+_mcp_game_helper="*res://addons/godot_ai/runtime/game_helper.gd"
+Spark="*res://addons/saltmire_spark/spark.gd"
+GodotxLabelUp="*res://addons/godotx_label_up/runtime/godotx_label_up.gd"
+Juice="*res://addons/saltmire_juice/juice.gd"
+Trail="*res://addons/saltmire_trail/trail.gd"
+PulseLiteUI="*res://addons/pulselite_ui/PulseLiteUI.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot_ai/plugin.cfg", "res://addons/saltmire_spark/plugin.cfg", "res://addons/godotx_label_up/plugin.cfg", "res://addons/saltmire_juice/plugin.cfg", "res://addons/saltmire_trail/plugin.cfg", "res://addons/pulselite_ui/plugin.cfg")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
